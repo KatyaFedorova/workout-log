@@ -1,0 +1,270 @@
+{
+  "dayId" : "posture",
+  "dayName" : "Posture",
+  "daySub" : "Upper back · neck · rounded shoulders. 3x\/week, chin tucks daily",
+  "exercises" : [
+    {
+      "cue" : "Face down, thumbs up, chin tucked. Hold 3-5 s at the top, no shrug. Video: https:\/\/us.physitrack.com\/home-exercise-video\/shoulder-y-raise-in-prone",
+      "id" : "E646B4F9-067B-4F4B-8A42-9BCA54B440EA",
+      "name" : "Prone Y Raise",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 60,
+      "sets" : [
+        {
+          "id" : "F518DE89-4B82-4E04-90FF-3A5861AE7BAA",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "56AAE5EA-99F6-4B8B-989C-F6990DFE51FF",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Forehead on a towel, squeeze shoulder blades. Hold 3-5 s, don't arch the low back. Video: https:\/\/library.theprehabguys.com\/vimeo-video\/prone-ts\/",
+      "id" : "966E94C1-A0AB-415C-9EBB-F36BD02F9386",
+      "name" : "Prone T Raise",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 60,
+      "sets" : [
+        {
+          "id" : "9A0F05E9-70B3-45FF-91F3-48E4EAC4E9EF",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "A743C4C4-3F55-4FC6-AE7A-2576044DCBF3",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Elbows back, shoulder blades together, neck long. Cable row at the gym works too. Video: https:\/\/us.physitrack.com\/home-exercise-video\/resisted-low-rows",
+      "id" : "D5643614-C53F-40CB-B031-5BBF2F1612DE",
+      "name" : "Band Row",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 60,
+      "sets" : [
+        {
+          "id" : "4F8F69A1-940D-4466-B96E-6B74563138A3",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "92DD9591-B849-4C6E-A5B2-8F91F6055EC1",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "1D03F6CD-DABE-4ED4-A3B1-D70E988C2467",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Rope or band at face height, pull to the face and apart. Band pull-aparts as a swap. Video: https:\/\/learn.athleanx.com\/articles\/do-this-home-exercise-every-day-no-equipment",
+      "id" : "A2427C32-5EFB-4BAA-B282-31CF448D3D1A",
+      "name" : "Face Pull",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 15,
+      "restSeconds" : 60,
+      "sets" : [
+        {
+          "id" : "C3D191B7-7F76-437F-9D20-3EC077C4AC88",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "88002992-22C4-4A9C-850C-382E252E903B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "63FC2059-5E08-4A36-9CA9-91999DC9E96B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Do this one DAILY. Draw chin straight back (double chin), hold 10 s each rep. Video: https:\/\/us.physitrack.com\/home-exercise-video\/chin--tuck",
+      "id" : "D498E7C3-7434-4058-B283-26971CB9D58A",
+      "name" : "Chin Tuck",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 0,
+      "sets" : [
+        {
+          "id" : "87FAE615-D350-4161-8E5C-1195488215EC",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Hold 30 s per set. Stop if the arm tingles. Video: https:\/\/library.theprehabguys.com\/vimeo-video\/pec-minor-stretch-doorway\/",
+      "id" : "D977826E-7562-4934-A6DB-A1D0BD283F17",
+      "name" : "Doorway Pec Minor Stretch",
+      "note" : "",
+      "repHigh" : 1,
+      "repLow" : 1,
+      "restSeconds" : 15,
+      "sets" : [
+        {
+          "id" : "1C50B1B9-3F0B-4BF3-985E-2B4F353229E0",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "479821F3-C4C2-42AF-8C07-49B4A8C48BE3",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "C5FC4933-ACDA-49D3-AAC7-C360FFFBF035",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Roller across the upper back, extend on the exhale, move up segment by segment, 1-2 min. Chin tucked, low back neutral. Video: https:\/\/ie.physitrack.com\/home-exercise-video\/thoracic-extension-using-a-foam-roller",
+      "id" : "B382A07F-F4BA-4B4B-AB63-26327AE7600F",
+      "name" : "Foam Roller Thoracic Extension",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 0,
+      "sets" : [
+        {
+          "id" : "3B401171-E483-4209-AC40-9ACE2DC43449",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    }
+  ],
+  "finished" : false,
+  "id" : "2026-11-30-posture",
+  "lastEditedAt" : "2026-11-30T01:59:09Z",
+  "notes" : [
+
+  ],
+  "startedAt" : "2026-11-30T01:59:09Z"
+}
