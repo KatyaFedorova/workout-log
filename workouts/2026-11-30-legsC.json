@@ -2,6 +2,7 @@
   "dayId" : "legsC",
   "dayName" : "Legs C",
   "daySub" : "Long-length glutes",
+  "endedAt" : "2026-11-30T14:13:07Z",
   "exercises" : [
     {
       "cue" : "5–10 cm platform. Left first. Empty bar, go till mussle worn fail, catch that sweet angle, platform lowest possible. Two rules - till failure and с максимальным растяжением.",
@@ -188,7 +189,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "10",
               "reps" : "12"
             }
@@ -245,9 +246,9 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-11-30-legsC",
-  "lastEditedAt" : "2026-11-30T14:10:14Z",
+  "lastEditedAt" : "2026-11-30T14:13:07Z",
   "notes" : [
 
   ],
