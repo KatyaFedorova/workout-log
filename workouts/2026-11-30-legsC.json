@@ -1,0 +1,255 @@
+{
+  "dayId" : "legsC",
+  "dayName" : "Legs C",
+  "daySub" : "Long-length glutes",
+  "exercises" : [
+    {
+      "cue" : "5–10 cm platform. Left first. Empty bar, go till mussle worn fail, catch that sweet angle, platform lowest possible. Two rules - till failure and с максимальным растяжением.",
+      "id" : "53B1EA83-7D57-4A38-93A6-CDBB867603A2",
+      "name" : "Deficit Reverse Lunge",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "414790D2-D948-4ED7-8C94-AB477E638118",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "BF09FAA9-53A7-4DFF-82B2-3CF5D07F194A",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "F1CC234F-04D0-43ED-A8C0-C002E7001A46",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "A3D5DD24-D4AE-4E1A-BC37-BF327138DD70",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Bodyweight. Add reps 6 to 8 to 10 to 12 before any load. Shin vertical, pelvis tucked. Till failure, grab edges of bench to balance",
+      "id" : "99B60CAC-CBE1-4938-BDEA-2EBF12010986",
+      "name" : "Single-Leg Hip Thrust",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 6,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "79A39013-6A59-4066-A6EB-529AEF85B6E9",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "92DED5DC-C428-440A-84B8-E371F59AB957",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "73AF8A03-A27E-409F-A4A3-666AEFCB9D2D",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Back toe down for balance only, ~90% of the load through the front leg.",
+      "id" : "EDDD6268-9234-4CD7-8242-11EF6DB65131",
+      "name" : "Kickstand RDL",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 10,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "B7E4FAF5-2E71-4021-B6ED-9E35B721C67C",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "5",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "7D10F114-0090-4E30-A8E5-45C2F12CF2BF",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "5",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "4077AA6F-B8DB-41CB-9F95-BD59A6C9738C",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "5",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "",
+      "id" : "B23CE06C-0453-4E0E-846C-6FE34D0485D2",
+      "name" : "Standing Cable Kickback",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 90,
+      "sets" : [
+        {
+          "id" : "C9933D3F-4738-4DB7-9FFC-9B061FE147D5",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "A3AFD157-BCD6-4442-B88A-1A552570136B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "1E0C88AE-B032-4542-BC46-7783C3A050F1",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Same machine as Monday - higher reps here.",
+      "id" : "485E2083-A97F-4D1A-B768-56E89F74B1F1",
+      "name" : "Seated Hip Abduction",
+      "note" : "",
+      "repHigh" : 20,
+      "repLow" : 15,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "349CF030-5CA1-4401-B656-F3961903921E",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "BEB07035-61D2-4B22-9B6E-B234FBA54934",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "DF57D74A-509C-4752-B5FD-90F2A38EB659",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    }
+  ],
+  "finished" : false,
+  "id" : "2026-11-30-legsC",
+  "lastEditedAt" : "2026-11-30T13:06:47Z",
+  "notes" : [
+
+  ],
+  "startedAt" : "2026-11-30T13:06:47Z"
+}
