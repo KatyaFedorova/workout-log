@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updated": "2026-11-25",
+  "version": 5,
+  "updated": "2026-12-01",
   "note": "Source of truth for the program. The app reads this on launch. Edit here or in the app.",
   "days": [
     {
@@ -10,6 +10,30 @@
       "sub": "Unilateral hip extension · glutes",
       "weekday": 2,
       "exercises": [
+        {
+          "name": "Warm up 1",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up push leg back",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up sit",
+          "sets": 1,
+          "repLow": 8,
+          "repHigh": 8,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
         {
           "name": "B-Stance Hip Thrust",
           "sets": 4,
@@ -60,6 +84,30 @@
       "weekday": 4,
       "exercises": [
         {
+          "name": "Warm up 1",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up push leg back",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up sit",
+          "sets": 1,
+          "repLow": 8,
+          "repHigh": 8,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
           "name": "Leg Press",
           "sets": 4,
           "repLow": 8,
@@ -100,6 +148,30 @@
       "sub": "Long-length glutes",
       "weekday": 6,
       "exercises": [
+        {
+          "name": "Warm up 1",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up push leg back",
+          "sets": 1,
+          "repLow": 10,
+          "repHigh": 10,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
+        {
+          "name": "Warm up sit",
+          "sets": 1,
+          "repLow": 8,
+          "repHigh": 8,
+          "restSeconds": 30,
+          "cue": "Warm-up. Bodyweight."
+        },
         {
           "name": "Deficit Reverse Lunge",
           "sets": 4,
