@@ -2,6 +2,7 @@
   "dayId" : "posture",
   "dayName" : "Posture",
   "daySub" : "Upper back · neck · rounded shoulders. 3x\/week, chin tucks daily",
+  "endedAt" : "2026-12-01T03:51:07Z",
   "exercises" : [
     {
       "cue" : "Face down, thumbs up, chin tucked. Hold 3-5 s at the top, no shrug. Video: https:\/\/us.physitrack.com\/home-exercise-video\/shoulder-y-raise-in-prone",
@@ -260,7 +261,7 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-11-30-posture",
   "lastEditedAt" : "2026-11-30T01:59:09Z",
   "notes" : [
