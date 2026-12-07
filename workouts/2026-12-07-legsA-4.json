@@ -91,7 +91,7 @@
             "B" : {
               "done" : false,
               "kg" : "5",
-              "reps" : ""
+              "reps" : "12"
             }
           }
         },
@@ -319,7 +319,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-07-legsA-4",
-  "lastEditedAt" : "2026-12-07T10:09:31Z",
+  "lastEditedAt" : "2026-12-07T10:13:08Z",
   "notes" : [
 
   ],
