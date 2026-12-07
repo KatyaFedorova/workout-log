@@ -76,7 +76,7 @@
       "unilateral" : false
     },
     {
-      "cue" : "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Mark your foot position. Feel booty after second set, lock pelvic on top. Do 6 kg next time",
+      "cue" : "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Mark your foot position. Feel booty after second set, lock pelvic on top. Do 6 kg next time, reach failure, keep pushing ",
       "id" : "B17FA502-72CE-4991-8758-7507AD2D3E2C",
       "name" : "B-Stance Hip Thrust",
       "note" : "",
@@ -147,7 +147,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "5",
+              "kg" : "4",
               "reps" : ""
             }
           }
@@ -157,9 +157,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
-              "kg" : "5",
-              "reps" : ""
+              "done" : true,
+              "kg" : "4",
+              "reps" : "10"
             }
           }
         },
@@ -319,7 +319,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-07-legsA-4",
-  "lastEditedAt" : "2026-12-07T10:28:22Z",
+  "lastEditedAt" : "2026-12-07T10:34:22Z",
   "notes" : [
 
   ],
