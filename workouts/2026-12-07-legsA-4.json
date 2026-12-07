@@ -17,7 +17,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -41,7 +41,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -65,7 +65,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -319,7 +319,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-07-legsA-4",
-  "lastEditedAt" : "2026-12-07T10:01:55Z",
+  "lastEditedAt" : "2026-12-07T10:09:31Z",
   "notes" : [
 
   ],
