@@ -186,7 +186,7 @@
       "note" : "",
       "repHigh" : 8,
       "repLow" : 8,
-      "restSeconds" : 90,
+      "restSeconds" : 120,
       "sets" : [
         {
           "id" : "58886503-2A2A-4402-803E-942AB0615BB8",
@@ -206,7 +206,7 @@
             "B" : {
               "done" : false,
               "kg" : "",
-              "reps" : ""
+              "reps" : "8"
             }
           }
         },
@@ -274,7 +274,7 @@
   ],
   "finished" : true,
   "id" : "2026-12-09-legsB",
-  "lastEditedAt" : "2026-12-09T08:42:38Z",
+  "lastEditedAt" : "2026-12-09T08:44:52Z",
   "notes" : [
 
   ],
