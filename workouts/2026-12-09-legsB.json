@@ -180,7 +180,7 @@
       "unilateral" : false
     },
     {
-      "cue" : "Bodyweight. Add reps 6 to 8 to 10 to 12 before any load. Shin vertical, pelvis tucked. Till failure, grab edges of bench to balance",
+      "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move",
       "id" : "E4FBC9A1-667B-4549-9DA0-C876D85F30D1",
       "name" : "Single-Leg Hip Thrust",
       "note" : "",
@@ -239,9 +239,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
-              "kg" : "40",
-              "reps" : ""
+              "done" : true,
+              "kg" : "35",
+              "reps" : "7"
             }
           }
         },
@@ -251,7 +251,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "40",
+              "kg" : "35",
               "reps" : ""
             }
           }
@@ -274,7 +274,7 @@
   ],
   "finished" : true,
   "id" : "2026-12-09-legsB",
-  "lastEditedAt" : "2026-12-09T08:48:56Z",
+  "lastEditedAt" : "2026-12-09T08:50:46Z",
   "notes" : [
 
   ],
