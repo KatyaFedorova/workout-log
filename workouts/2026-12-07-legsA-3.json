@@ -2,6 +2,7 @@
   "dayId" : "legsA",
   "dayName" : "Legs A",
   "daySub" : "Unilateral hip extension · glutes",
+  "endedAt" : "2026-12-09T08:30:08Z",
   "exercises" : [
     {
       "cue" : "Warm-up. Bodyweight.",
@@ -317,7 +318,7 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-12-07-legsA-3",
   "lastEditedAt" : "2026-12-07T10:01:20Z",
   "notes" : [
