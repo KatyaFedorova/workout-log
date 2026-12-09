@@ -2,6 +2,7 @@
   "dayId" : "legsB",
   "dayName" : "Legs B",
   "daySub" : "Quads · calves · left glute",
+  "endedAt" : "2026-12-09T08:29:57Z",
   "exercises" : [
     {
       "cue" : "Warm-up. Bodyweight.",
@@ -271,7 +272,7 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-12-09-legsB",
   "lastEditedAt" : "2026-12-09T08:28:33Z",
   "notes" : [
