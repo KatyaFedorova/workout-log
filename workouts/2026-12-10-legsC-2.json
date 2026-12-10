@@ -1,0 +1,270 @@
+{
+  "dayId" : "legsC",
+  "dayName" : "Legs C",
+  "daySub" : "Long-length glutes",
+  "exercises" : [
+    {
+      "cue" : "Warm-up. Bodyweight.",
+      "id" : "2BD8DE01-DE3F-4545-A8CF-1B9E511170DF",
+      "name" : "Warm up 1",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "2BA9453F-FC41-40D7-B99C-3DC3FDB6378F",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+      "id" : "971A40D2-C2E7-48BD-AA1E-7EA45B18F81F",
+      "name" : "Warm up push leg back",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "E4142916-3137-4E90-A611-D5C66BE932CA",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Really low, like really, each time go lover",
+      "id" : "80008BD2-5A56-4F90-A79F-18F6F14615DD",
+      "name" : "Warm up sit",
+      "note" : "",
+      "repHigh" : 8,
+      "repLow" : 8,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "58726A16-1B24-44A2-82F4-5D83536E7171",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "5–10 cm platform. Left first. Empty bar, go till mussle worn fail, catch that sweet angle, platform lowest possible. Two rules - till failure and с максимальным растяжением.",
+      "id" : "B348788C-F25D-4A1A-8C63-411E4B51BE72",
+      "name" : "Deficit Reverse Lunge",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "01547018-5650-43C1-A260-D6B3B040AE69",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "76EE4275-AB1E-4B51-BCAD-F04FF2CCA828",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "0D697376-1717-4220-A7C1-1ED58E3FE7B6",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "3",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move",
+      "id" : "B3DA443A-3FFD-4564-9916-CD3D22A61B5E",
+      "name" : "Single-Leg Hip Thrust",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 6,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "69D6FCE6-737C-4EF0-AABB-D48787A4E89B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "D9471C22-72B6-4589-A772-BC67085DDF78",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "5F87CF4E-9EA1-4FF8-BF24-7DB619F4B529",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Coach: Set 3: LEFT leg only.",
+      "id" : "8BEADFE6-D3DE-4BBD-822A-659CE420D582",
+      "name" : "Standing Cable Kickback",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 90,
+      "sets" : [
+        {
+          "id" : "ECBB2F1B-2907-4997-BCC0-0561A722A8BC",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "0D395DD0-8B56-4E3B-A271-8420E2240C3B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "70E412E0-2EE9-4FA4-9B3A-938FDC2F5EFF",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Same machine as Monday - higher reps here.",
+      "id" : "875AC89C-D0B4-45BC-972B-373B930B57A4",
+      "name" : "Seated Hip Abduction",
+      "note" : "",
+      "repHigh" : 20,
+      "repLow" : 15,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "D8BF1D0F-A6F7-461E-B7A5-6E70813EDC53",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "5EB4EC4C-2C56-44AE-912F-2D2C48EA1773",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "B0EC99FC-C475-4B9D-A876-2E97DA594AAD",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    }
+  ],
+  "finished" : false,
+  "id" : "2026-12-10-legsC-2",
+  "lastEditedAt" : "2026-12-10T03:39:18Z",
+  "notes" : [
+
+  ],
+  "startedAt" : "2026-12-10T03:39:18Z"
+}
