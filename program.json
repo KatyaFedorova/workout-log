@@ -108,6 +108,14 @@
           "cue": "Really low, like really, each time go lover"
         },
         {
+          "name": "Single-Leg Hip Thrust",
+          "sets": 3,
+          "repLow": 8,
+          "repHigh": 8,
+          "restSeconds": 120,
+          "cue": "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move | Coach: Sets 1-2 stop 1 rep short, set 3 to failure."
+        },
+        {
           "name": "Leg Press",
           "sets": 4,
           "repLow": 8,
@@ -122,14 +130,6 @@
           "repHigh": 15,
           "restSeconds": 90,
           "cue": "Back to 35 kg. | Coach: Next: 30 kg. Go to 35 when you hit 15 on all sets."
-        },
-        {
-          "name": "Single-Leg Hip Thrust",
-          "sets": 3,
-          "repLow": 8,
-          "repHigh": 8,
-          "restSeconds": 120,
-          "cue": "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move | Coach: Sets 1-2 stop 1 rep short, set 3 to failure."
         },
         {
           "name": "Leg Press Calf Press",
