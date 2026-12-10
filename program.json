@@ -116,6 +116,14 @@
           "cue": "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move | Coach: Sets 1-2 stop 1 rep short, set 3 to failure."
         },
         {
+          "name": "Kickstand RDL",
+          "sets": 3,
+          "repLow": 10,
+          "repHigh": 12,
+          "restSeconds": 120,
+          "cue": "Back toe down for balance only, ~90% of the load through the front leg."
+        },
+        {
           "name": "Leg Press",
           "sets": 4,
           "repLow": 8,
@@ -174,7 +182,7 @@
         },
         {
           "name": "Deficit Reverse Lunge",
-          "sets": 4,
+          "sets": 3,
           "repLow": 8,
           "repHigh": 10,
           "restSeconds": 120,
@@ -182,27 +190,19 @@
         },
         {
           "name": "Single-Leg Hip Thrust",
-          "sets": 4,
+          "sets": 3,
           "repLow": 6,
           "repHigh": 12,
           "restSeconds": 120,
-          "cue": "Bodyweight. Add reps 6 to 8 to 10 to 12 before any load. Shin vertical, pelvis tucked. Till failure, grab edges of bench to balance | Coach: Set 4: one extra set, LEFT leg only."
-        },
-        {
-          "name": "Kickstand RDL",
-          "sets": 3,
-          "repLow": 10,
-          "repHigh": 12,
-          "restSeconds": 120,
-          "cue": "Back toe down for balance only, ~90% of the load through the front leg."
+          "cue": "Bodyweight. Add reps 6 to 8 to 10 to 12 before any load. Shin vertical, pelvis tucked. Till failure, grab edges of bench to balance"
         },
         {
           "name": "Standing Cable Kickback",
-          "sets": 4,
+          "sets": 3,
           "repLow": 12,
           "repHigh": 15,
           "restSeconds": 90,
-          "cue": "Coach: Set 4: one extra set, LEFT leg only."
+          "cue": "Coach: Set 3: LEFT leg only."
         },
         {
           "name": "Seated Hip Abduction",
