@@ -2,6 +2,7 @@
   "dayId" : "legsC",
   "dayName" : "Legs C",
   "daySub" : "Long-length glutes",
+  "endedAt" : "2026-12-10T02:55:10Z",
   "exercises" : [
     {
       "cue" : "Warm-up. Bodyweight.",
@@ -279,7 +280,7 @@
         },
         {
           "id" : "22B36969-B7DA-4712-AC6D-53F7A0527D9E",
-          "note" : "",
+          "note" : "Left only",
           "values" : {
             "B" : {
               "done" : false,
@@ -339,9 +340,9 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-12-10-legsC",
-  "lastEditedAt" : "2026-12-10T02:54:12Z",
+  "lastEditedAt" : "2026-12-10T02:55:08Z",
   "notes" : [
 
   ],
