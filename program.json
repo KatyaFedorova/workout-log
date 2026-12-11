@@ -1,283 +1,283 @@
 {
-  "version": 6,
-  "updated": "2026-12-10",
-  "note": "Source of truth for the program. The app reads this on launch. Edit here or in the app.",
-  "days": [
+  "days" : [
     {
-      "id": "legsA",
-      "badge": "MON",
-      "name": "Legs A",
-      "sub": "Unilateral hip extension · glutes",
-      "weekday": 2,
-      "exercises": [
+      "badge" : "MON",
+      "exercises" : [
         {
-          "name": "Warm up 1",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight."
+          "cue" : "Warm-up. Bodyweight.",
+          "name" : "Warm up 1",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up push leg back",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute."
+          "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+          "name" : "Warm up push leg back",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up sit",
-          "sets": 1,
-          "repLow": 8,
-          "repHigh": 8,
-          "restSeconds": 30,
-          "cue": "Really low, like really, each time go lover"
+          "cue" : "Really low, like really, each time go lover",
+          "name" : "Warm up sit",
+          "repHigh" : 8,
+          "repLow" : 8,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "B-Stance Hip Thrust",
-          "sets": 4,
-          "repLow": 8,
-          "repHigh": 12,
-          "restSeconds": 120,
-          "cue": "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Mark your foot position. Feel booty after second set, lock pelvic on top | Coach: Stay at 5-6 kg until technique feels right. Make it harder with a 2 s hold at the top and 3 s lowering."
+          "cue" : "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Mark your foot position. Feel booty after second set, lock pelvic on top. Do 6 kg next time, reach failure, keep pushing ",
+          "name" : "B-Stance Hip Thrust",
+          "repHigh" : 12,
+          "repLow" : 8,
+          "restSeconds" : 120,
+          "sets" : 4
         },
         {
-          "name": "Bulgarian Split Squat",
-          "sets": 4,
-          "repLow": 8,
-          "repHigh": 10,
-          "restSeconds": 120,
-          "cue": "Torso leaned 30-45 degrees forward. Left first. Pause at the bottomm to engage glute"
+          "cue" : "Torso leaned 30-45 degrees forward. Left first. Pause at the bottomm to engage glute",
+          "name" : "Bulgarian Split Squat",
+          "repHigh" : 10,
+          "repLow" : 8,
+          "restSeconds" : 120,
+          "sets" : 4
         },
         {
-          "name": "Romanian Deadlift",
-          "sets": 3,
-          "repLow": 8,
-          "repHigh": 10,
-          "restSeconds": 120,
-          "cue": "Feel badly left glute and range is barely bellow the knee. Go for a good range and slowly with pause at the bottom"
+          "cue" : "Feel badly left glute and range is barely bellow the knee. Go for a good range and slowly with pause at the bottom",
+          "name" : "Romanian Deadlift",
+          "repHigh" : 10,
+          "repLow" : 8,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Seated Hip Abduction",
-          "sets": 3,
-          "repLow": 12,
-          "repHigh": 15,
-          "restSeconds": 90,
-          "cue": "Torso leaned forward. Stop at 15, then add load."
+          "cue" : "Torso leaned forward. Stop at 15, then add load.",
+          "name" : "Seated Hip Abduction",
+          "repHigh" : 15,
+          "repLow" : 12,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Standing Cable Kickback",
-          "sets": 3,
-          "repLow": 12,
-          "repHigh": 15,
-          "restSeconds": 90,
-          "cue": "Torso near parallel to the floor. | Coach: Set 3: one extra set, LEFT leg only."
+          "cue" : "Torso near parallel to the floor. | Coach: Set 3: one extra set, LEFT leg only.",
+          "name" : "Standing Cable Kickback",
+          "repHigh" : 15,
+          "repLow" : 12,
+          "restSeconds" : 90,
+          "sets" : 3
         }
-      ]
+      ],
+      "id" : "legsA",
+      "name" : "Legs A",
+      "sub" : "Unilateral hip extension · glutes",
+      "weekday" : 2
     },
     {
-      "id": "legsB",
-      "badge": "WED",
-      "name": "Legs B",
-      "sub": "Quads · calves · left glute",
-      "weekday": 4,
-      "exercises": [
+      "badge" : "WED",
+      "exercises" : [
         {
-          "name": "Warm up 1",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight."
+          "cue" : "Warm-up. Bodyweight.",
+          "name" : "Warm up 1",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up push leg back",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute."
+          "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+          "name" : "Warm up push leg back",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up sit",
-          "sets": 1,
-          "repLow": 8,
-          "repHigh": 8,
-          "restSeconds": 30,
-          "cue": "Really low, like really, each time go lover"
+          "cue" : "Really low, like really, each time go lover",
+          "name" : "Warm up sit",
+          "repHigh" : 8,
+          "repLow" : 8,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Single-Leg Hip Thrust",
-          "sets": 3,
-          "repLow": 8,
-          "repHigh": 8,
-          "restSeconds": 120,
-          "cue": "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move | Coach: Sets 1-2 stop 1 rep short, set 3 to failure."
+          "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move",
+          "name" : "Single-Leg Hip Thrust",
+          "repHigh" : 8,
+          "repLow" : 8,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Kickstand RDL",
-          "sets": 3,
-          "repLow": 10,
-          "repHigh": 12,
-          "restSeconds": 120,
-          "cue": "Back toe down for balance only, ~90% of the load through the front leg."
+          "cue" : "Back toe down for balance only, ~90% of the load through the front leg.",
+          "name" : "Kickstand RDL",
+          "repHigh" : 12,
+          "repLow" : 10,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Leg Press",
-          "sets": 4,
-          "repLow": 8,
-          "repHigh": 10,
-          "restSeconds": 150,
-          "cue": "Feet mid-platform, controlled, no lumbar rounding at the bottom, ax | Coach: Done (4x10 at 50). Next: 55 kg until 10 reps on all 4 sets."
+          "cue" : "Feet mid-platform, controlled, no lumbar rounding at the bottom, ax",
+          "name" : "Leg Press",
+          "repHigh" : 10,
+          "repLow" : 8,
+          "restSeconds" : 150,
+          "sets" : 4
         },
         {
-          "name": "Leg Extension",
-          "sets": 3,
-          "repLow": 12,
-          "repHigh": 15,
-          "restSeconds": 90,
-          "cue": "Back to 35 kg. | Coach: Next: 30 kg. Go to 35 when you hit 15 on all sets."
+          "cue" : "Back to 35 kg. | Coach: Next: 30 kg. Go to 35 when you hit 15 on all sets.",
+          "name" : "Leg Extension",
+          "repHigh" : 15,
+          "repLow" : 12,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Leg Press Calf Press",
-          "sets": 3,
-          "repLow": 10,
-          "repHigh": 12,
-          "restSeconds": 90,
-          "cue": "Forefoot on the plate edge, knees soft, full heel sink, 2s pause. 45 kg. | Coach: For now: 35 kg until you finish all 3 sets, then go up."
+          "cue" : "Forefoot on the plate edge, knees soft, full heel sink, 2s pause. 45 kg. | Coach: For now: 35 kg until you finish all 3 sets, then go up.",
+          "name" : "Leg Press Calf Press",
+          "repHigh" : 12,
+          "repLow" : 10,
+          "restSeconds" : 90,
+          "sets" : 3
         }
-      ]
+      ],
+      "id" : "legsB",
+      "name" : "Legs B",
+      "sub" : "Quads · calves · left glute",
+      "weekday" : 4
     },
     {
-      "id": "legsC",
-      "badge": "FRI",
-      "name": "Legs C",
-      "sub": "Long-length glutes",
-      "weekday": 6,
-      "exercises": [
+      "badge" : "FRI",
+      "exercises" : [
         {
-          "name": "Warm up 1",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight."
+          "cue" : "Warm-up. Bodyweight.",
+          "name" : "Warm up 1",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up push leg back",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute."
+          "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+          "name" : "Warm up push leg back",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Warm up sit",
-          "sets": 1,
-          "repLow": 8,
-          "repHigh": 8,
-          "restSeconds": 30,
-          "cue": "Warm-up. Bodyweight."
+          "cue" : "Really low, like really, each time go lover",
+          "name" : "Warm up sit",
+          "repHigh" : 8,
+          "repLow" : 8,
+          "restSeconds" : 30,
+          "sets" : 1
         },
         {
-          "name": "Deficit Reverse Lunge",
-          "sets": 3,
-          "repLow": 8,
-          "repHigh": 10,
-          "restSeconds": 120,
-          "cue": "5–10 cm platform. Left first. Empty bar, go till mussle worn fail, catch that sweet angle, platform lowest possible. Two rules - till failure and с максимальным растяжением. | Coach: 3 sets for now. After 2 Fridays where you finish ALL exercises (kickbacks too) with energy left, add a 4th set here."
+          "cue" : "5–10 cm platform. Left first. Empty bar, go till mussle worn fail, catch that sweet angle, platform lowest possible. Two rules - till failure and с максимальным растяжением. Add set 4 if will finish 2 Fri all exercises same for he next exercise ",
+          "name" : "Deficit Reverse Lunge",
+          "repHigh" : 10,
+          "repLow" : 8,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Single-Leg Hip Thrust",
-          "sets": 3,
-          "repLow": 6,
-          "repHigh": 12,
-          "restSeconds": 120,
-          "cue": "Bodyweight. Add reps 6 to 8 to 10 to 12 before any load. Shin vertical, pelvis tucked. Till failure, grab edges of bench to balance"
+          "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move",
+          "name" : "Single-Leg Hip Thrust",
+          "repHigh" : 12,
+          "repLow" : 6,
+          "restSeconds" : 120,
+          "sets" : 3
         },
         {
-          "name": "Standing Cable Kickback",
-          "sets": 3,
-          "repLow": 12,
-          "repHigh": 15,
-          "restSeconds": 90,
-          "cue": "Coach: Set 3: LEFT leg only."
+          "cue" : "Coach: Set 3: LEFT leg only.",
+          "name" : "Standing Cable Kickback",
+          "repHigh" : 15,
+          "repLow" : 12,
+          "restSeconds" : 90,
+          "sets" : 3
         },
         {
-          "name": "Seated Hip Abduction",
-          "sets": 3,
-          "repLow": 15,
-          "repHigh": 20,
-          "restSeconds": 90,
-          "cue": "Same machine as Monday - higher reps here."
+          "cue" : "Same machine as Monday - higher reps here.",
+          "name" : "Seated Hip Abduction",
+          "repHigh" : 20,
+          "repLow" : 15,
+          "restSeconds" : 120,
+          "sets" : 3
         }
-      ]
+      ],
+      "id" : "legsC",
+      "name" : "Legs C",
+      "sub" : "Long-length glutes",
+      "weekday" : 6
     },
     {
-      "id": "posture",
-      "badge": "TUE",
-      "name": "Posture",
-      "sub": "Upper back · neck · rounded shoulders. 3x/week, chin tucks daily",
-      "weekday": 3,
-      "exercises": [
+      "badge" : "TUE",
+      "exercises" : [
         {
-          "name": "Prone Y Raise",
-          "sets": 2,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 60,
-          "cue": "Face down, thumbs up, chin tucked. Hold 3-5 s at the top, no shrug. Video: https://us.physitrack.com/home-exercise-video/shoulder-y-raise-in-prone"
+          "cue" : "Face down, thumbs up, chin tucked. Hold 3-5 s at the top, no shrug. Video: https:\/\/us.physitrack.com\/home-exercise-video\/shoulder-y-raise-in-prone",
+          "name" : "Prone Y Raise",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 60,
+          "sets" : 2
         },
         {
-          "name": "Prone T Raise",
-          "sets": 2,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 60,
-          "cue": "Forehead on a towel, squeeze shoulder blades. Hold 3-5 s, don't arch the low back. Video: https://library.theprehabguys.com/vimeo-video/prone-ts/"
+          "cue" : "Forehead on a towel, squeeze shoulder blades. Hold 3-5 s, don't arch the low back. Video: https:\/\/library.theprehabguys.com\/vimeo-video\/prone-ts\/",
+          "name" : "Prone T Raise",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 60,
+          "sets" : 2
         },
         {
-          "name": "Band Row",
-          "sets": 3,
-          "repLow": 12,
-          "repHigh": 15,
-          "restSeconds": 60,
-          "cue": "Elbows back, shoulder blades together, neck long. Cable row at the gym works too. Video: https://us.physitrack.com/home-exercise-video/resisted-low-rows"
+          "cue" : "Elbows back, shoulder blades together, neck long. Cable row at the gym works too. Video: https:\/\/us.physitrack.com\/home-exercise-video\/resisted-low-rows",
+          "name" : "Band Row",
+          "repHigh" : 15,
+          "repLow" : 12,
+          "restSeconds" : 60,
+          "sets" : 3
         },
         {
-          "name": "Face Pull",
-          "sets": 3,
-          "repLow": 15,
-          "repHigh": 15,
-          "restSeconds": 60,
-          "cue": "Rope or band at face height, pull to the face and apart. Band pull-aparts as a swap. Video: https://learn.athleanx.com/articles/do-this-home-exercise-every-day-no-equipment"
+          "cue" : "Rope or band at face height, pull to the face and apart. Band pull-aparts as a swap. Video: https:\/\/learn.athleanx.com\/articles\/do-this-home-exercise-every-day-no-equipment",
+          "name" : "Face Pull",
+          "repHigh" : 15,
+          "repLow" : 15,
+          "restSeconds" : 60,
+          "sets" : 3
         },
         {
-          "name": "Chin Tuck",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 0,
-          "cue": "Do this one DAILY. Draw chin straight back (double chin), hold 10 s each rep. Video: https://us.physitrack.com/home-exercise-video/chin--tuck"
+          "cue" : "Do this one DAILY. Draw chin straight back (double chin), hold 10 s each rep. Video: https:\/\/us.physitrack.com\/home-exercise-video\/chin--tuck",
+          "name" : "Chin Tuck",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 0,
+          "sets" : 1
         },
         {
-          "name": "Doorway Pec Minor Stretch",
-          "sets": 3,
-          "repLow": 1,
-          "repHigh": 1,
-          "restSeconds": 15,
-          "cue": "Hold 30 s per set. Stop if the arm tingles. Video: https://library.theprehabguys.com/vimeo-video/pec-minor-stretch-doorway/"
+          "cue" : "Hold 30 s per set. Stop if the arm tingles. Video: https:\/\/library.theprehabguys.com\/vimeo-video\/pec-minor-stretch-doorway\/",
+          "name" : "Doorway Pec Minor Stretch",
+          "repHigh" : 1,
+          "repLow" : 1,
+          "restSeconds" : 15,
+          "sets" : 3
         },
         {
-          "name": "Foam Roller Thoracic Extension",
-          "sets": 1,
-          "repLow": 10,
-          "repHigh": 10,
-          "restSeconds": 0,
-          "cue": "Roller across the upper back, extend on the exhale, move up segment by segment, 1-2 min. Chin tucked, low back neutral. Video: https://ie.physitrack.com/home-exercise-video/thoracic-extension-using-a-foam-roller"
+          "cue" : "Roller across the upper back, extend on the exhale, move up segment by segment, 1-2 min. Chin tucked, low back neutral. Video: https:\/\/ie.physitrack.com\/home-exercise-video\/thoracic-extension-using-a-foam-roller",
+          "name" : "Foam Roller Thoracic Extension",
+          "repHigh" : 10,
+          "repLow" : 10,
+          "restSeconds" : 0,
+          "sets" : 1
         }
-      ]
+      ],
+      "id" : "posture",
+      "name" : "Posture",
+      "sub" : "Upper back · neck · rounded shoulders. 3x\/week, chin tucks daily",
+      "weekday" : 3
     }
-  ]
+  ],
+  "note" : "Source of truth for the program. The app reads this on launch.",
+  "updated" : "2026-12-11",
+  "version" : 3
 }
