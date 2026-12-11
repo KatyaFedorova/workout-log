@@ -122,7 +122,7 @@
       "unilateral" : false
     },
     {
-      "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! Like sexy move",
+      "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! That sexy move, 2 sec pause on the top ",
       "id" : "42BD4D0F-D0BB-4234-86C8-48E977B82649",
       "name" : "Single-Leg Hip Thrust",
       "note" : "",
@@ -157,9 +157,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
-              "reps" : ""
+              "reps" : "9"
             }
           }
         }
@@ -262,7 +262,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-11-legsC",
-  "lastEditedAt" : "2026-12-11T10:27:04Z",
+  "lastEditedAt" : "2026-12-11T10:31:36Z",
   "notes" : [
 
   ],
