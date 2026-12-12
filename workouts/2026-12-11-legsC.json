@@ -2,6 +2,7 @@
   "dayId" : "legsC",
   "dayName" : "Legs C",
   "daySub" : "Long-length glutes",
+  "endedAt" : "2026-12-12T02:31:56Z",
   "exercises" : [
     {
       "cue" : "Warm-up. Bodyweight.",
@@ -260,11 +261,15 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-12-11-legsC",
-  "lastEditedAt" : "2026-12-11T10:59:36Z",
+  "lastEditedAt" : "2026-12-11T11:00:03Z",
   "notes" : [
-
+    {
+      "at" : "2026-12-11T11:00:03Z",
+      "id" : "ECB02698-B5C0-472B-92C2-EB404DAA681C",
+      "text" : "Sweet spot this amount of exercises, I feel like leave all like it is and grow weight"
+    }
   ],
   "startedAt" : "2026-12-11T09:44:31Z"
 }
