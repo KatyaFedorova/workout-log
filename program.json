@@ -28,7 +28,7 @@
           "sets" : 1
         },
         {
-          "cue" : "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Mark your foot position. Feel booty after second set, lock pelvic on top. Do 6 kg next time, reach failure, keep pushing ",
+          "cue" : "Shin vertical at the top, pelvis tucked, ribs down. Left leg first. Feel booty after second set, lock pelvic on top. Do 6 kg next time, reach failure, keep pushing ",
           "name" : "B-Stance Hip Thrust",
           "repHigh" : 12,
           "repLow" : 8,
@@ -278,6 +278,6 @@
     }
   ],
   "note" : "Source of truth for the program. The app reads this on launch.",
-  "updated" : "2026-12-11",
+  "updated" : "2026-12-14",
   "version" : 3
 }
