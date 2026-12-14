@@ -17,7 +17,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -41,7 +41,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -65,7 +65,7 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
               "reps" : ""
             }
@@ -90,7 +90,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "5",
+              "kg" : "6",
               "reps" : ""
             }
           }
@@ -101,7 +101,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "5",
+              "kg" : "6",
               "reps" : ""
             }
           }
@@ -112,7 +112,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "5",
+              "kg" : "6",
               "reps" : ""
             }
           }
@@ -330,7 +330,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-14-legsA",
-  "lastEditedAt" : "2026-12-14T10:50:45Z",
+  "lastEditedAt" : "2026-12-14T11:04:13Z",
   "notes" : [
 
   ],
