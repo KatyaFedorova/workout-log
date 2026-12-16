@@ -1,0 +1,327 @@
+{
+  "dayId" : "legsB",
+  "dayName" : "Legs B",
+  "daySub" : "Quads · calves · left glute",
+  "exercises" : [
+    {
+      "cue" : "Warm-up. Bodyweight.",
+      "id" : "53BE0CBF-528E-4369-AF16-E683997804A3",
+      "name" : "Warm up 1",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "24F0601C-97CC-46D8-A8E3-101083042F4C",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+      "id" : "9C6EF0F9-A4FB-4077-992A-1A3E2A8F6A23",
+      "name" : "Warm up push leg back",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "93699017-FF27-48B5-882F-0E5016E10A5B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Really low, like really, each time go lover",
+      "id" : "F85A714F-4D95-4689-B613-BA1B0359F90B",
+      "name" : "Warm up sit",
+      "note" : "",
+      "repHigh" : 8,
+      "repLow" : 8,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "4FDEB41F-2205-4431-9FB5-1729D0385B8C",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "beShin vertical, pelvis tucked. Till failure, grab edges of bench to balan, pelvic goes first!!! That sexy move, 2 sec pause on the top ",
+      "id" : "6405D2C3-2B57-4801-852C-15704947D1C7",
+      "name" : "Single-Leg Hip Thrust",
+      "note" : "",
+      "repHigh" : 8,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "3156DB3D-2B78-4798-B6D0-500AA6C17A3E",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "529BE433-F418-48D0-9687-876BF55D855D",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "8A16A11F-BC7B-44E4-8C9C-4D0BFC58B064",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Back toe down for balance only, ~90% of the load through the front leg.",
+      "id" : "B3160444-2157-46A5-B57C-92F9F0A3B8C5",
+      "name" : "Kickstand RDL",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 10,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "18E61C07-DEBD-4CA0-BAE6-2C32D223C3B2",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "5",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "59114B98-BC8D-4883-92F1-A66C1880B9E0",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "03C2E54E-849C-439E-9389-851727DB3E3B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Feet mid-platform, controlled, no lumbar rounding at the bottom, ax",
+      "id" : "C994292F-C705-4F6A-B616-A1F97C01DC84",
+      "name" : "Leg Press",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 8,
+      "restSeconds" : 150,
+      "sets" : [
+        {
+          "id" : "2668FEC9-08FD-437C-BD36-5196F87FAD2F",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "50",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "62F828F6-B578-4903-9FF0-43F285267777",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "50",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "340CF2BF-B96C-4884-85F7-352810CA16DB",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "50",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "A0CECB57-FB4F-418C-A4C5-CFE18D11A1D4",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "50",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Back to 35 kg. | Coach: Next: 30 kg. Go to 35 when you hit 15 on all sets.",
+      "id" : "80E9B328-DC87-4649-910B-85295A44FEC2",
+      "name" : "Leg Extension",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "C2B7280B-09E4-46C8-8902-1C92EF8FB08B",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "25",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "64D383CB-6439-4E4C-81AB-26CC7FE8158A",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "25",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "61252481-18CF-4FBB-BA6F-F76F60FDA55A",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "25",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Forefoot on the plate edge, knees soft, full heel sink, 2s pause. 45 kg. | Coach: For now: 35 kg until you finish all 3 sets, then go up.",
+      "id" : "38D3169C-2EC9-43D7-A015-88B6EAE39F96",
+      "name" : "Leg Press Calf Press",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 10,
+      "restSeconds" : 90,
+      "sets" : [
+        {
+          "id" : "8A5B8066-1EC9-4ACD-9957-0F2405C37414",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "35",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "F8E87237-980D-48DF-8BA8-E3B2E7EAECBE",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "35",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "8E90BEA9-F7AB-4C03-8335-FCF89396AA91",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "35",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    }
+  ],
+  "finished" : false,
+  "id" : "2026-12-16-legsB",
+  "lastEditedAt" : "2026-12-16T08:01:44Z",
+  "notes" : [
+
+  ],
+  "startedAt" : "2026-12-16T08:01:44Z"
+}
