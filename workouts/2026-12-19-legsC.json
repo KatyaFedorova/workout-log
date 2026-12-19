@@ -135,9 +135,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "",
-              "reps" : ""
+              "reps" : "12"
             }
           }
         },
@@ -262,7 +262,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-19-legsC",
-  "lastEditedAt" : "2026-12-19T05:40:17Z",
+  "lastEditedAt" : "2026-12-19T05:41:33Z",
   "notes" : [
     {
       "at" : "2026-12-19T05:08:56Z",
