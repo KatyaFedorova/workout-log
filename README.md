@@ -1,10 +1,7 @@
-# Benny Workout Monster
+# workout-log
 
-A native iOS strength-training logger and the training data it writes, in one repo.
-
-- `app/` — the SwiftUI app. Build and install steps: [`app/SETUP.md`](app/SETUP.md).
-- `workouts/`, `activities/`, `program.json`, `config.json` — data the app pushes here
-  after every session. One JSON file per session under `workouts/`.
+Private training data for [Benny Workout Monster](https://github.com/KatyaFedorova/benny-workout-monster).
+The app pushes here after every session. One JSON file per session under `workouts/`.
 
 Each file:
 
