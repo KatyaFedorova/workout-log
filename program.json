@@ -278,6 +278,6 @@
     }
   ],
   "note" : "Source of truth for the program. The app reads this on launch.",
-  "updated" : "2026-12-14",
+  "updated" : "2026-12-19",
   "version" : 3
 }
