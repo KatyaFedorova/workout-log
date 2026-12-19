@@ -76,7 +76,7 @@ To ship an update later, bump the build number and archive again.
 
 ## 3. Connect it (1 min)
 
-Open the app → gear icon → enter `<you>/benny-workout-monster` and paste the token →
+Open the app → gear icon → paste the token (the repo is built in) →
 **Save and test connection**. It should say *Connected to …(private)*.
 
 Then tap **Pull anything missing** to bring down the Hevy history.

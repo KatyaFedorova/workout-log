@@ -5,7 +5,6 @@ struct SettingsView: View {
     @EnvironmentObject var store: Store
     @Environment(\.dismiss) private var dismiss
 
-    @State private var repo = ""
     @State private var token = ""
     @State private var status = ""
     @State private var checking = false
@@ -53,21 +52,17 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    TextField("owner/repo", text: $repo)
-                        .textInputAutocapitalization(.never)
-                        .autocorrectionDisabled()
                     SecureField("GitHub token", text: $token)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                 } header: {
                     Text("Sync")
                 } footer: {
-                    Text("Workouts save to this phone first, then push to a GitHub repo you own. The token lives in the iOS Keychain, never in the app's files. A fine-grained token with Contents: Read and write on that one repo is enough. Reading a public repo needs no token — the repo name alone will pull your history down.")
+                    Text("Workouts save to this phone first, then push to \(store.sync.repo). The token lives in the iOS Keychain, never in the app's files. A fine-grained token with Contents: Read and write on that one repo is enough.")
                 }
 
                 Section {
                     Button {
-                        store.sync.repo = repo.trimmingCharacters(in: .whitespaces)
                         store.sync.token = token.trimmingCharacters(in: .whitespaces)
                         Task {
                             checking = true
@@ -81,7 +76,7 @@ struct SettingsView: View {
                             if checking { Spacer(); ProgressView() }
                         }
                     }
-                    .disabled(repo.isEmpty || checking)
+                    .disabled(checking)
 
                     if !status.isEmpty {
                         Text(status).font(.footnote)
@@ -93,7 +88,6 @@ struct SettingsView: View {
                     Button("Push everything to GitHub") { Task { await store.pushAll() } }
                         .disabled(!store.sync.isConfigured)
                     Button("Pull anything missing") { Task { await store.pullAll() } }
-                        .disabled(!store.sync.canRead)
                 } header: {
                     Text("Manual sync")
                 } footer: {
@@ -147,7 +141,6 @@ struct SettingsView: View {
                 }
             }
             .onAppear {
-                repo = store.sync.repo
                 token = store.sync.token
                 focus = store.playbook.focus
                 kcal = store.playbook.dailyCalories

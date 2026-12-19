@@ -543,7 +543,7 @@ struct SyncBadge: View {
             case .idle:
                 Text(store.sync.isConfigured
                      ? "Synced to \(store.sync.repo)"
-                     : "Saved on this phone. Add a GitHub repo in Settings to sync.")
+                     : "Saved on this phone. Add your GitHub token in Settings to sync.")
             case .syncing: Text("Syncing…")
             case .ok(let d): Text("Synced to \(store.sync.repo) at \(d.formatted(date: .omitted, time: .shortened))")
             case .failed(let m): Text("Sync failed — \(m)").foregroundStyle(.orange)

@@ -97,7 +97,6 @@ final class Store: ObservableObject {
     /// the cached version in place — never fall back to the built-in copy once we've
     /// seen a real one.
     func refreshProgram() async {
-        guard sync.canRead else { return }
 
         if let data = try? await sync.get(path: "program.json"),
            let f = try? JSONDecoder().decode(ProgramFile.self, from: data), !f.days.isEmpty {
@@ -745,7 +744,6 @@ final class Store: ObservableObject {
         await migratePlaybookIntoProgram()   // after the fetch, so it edits the real template
         await flushPendingDeletions()   // before the pull, or it fetches them straight back
         await importBody()
-        guard sync.canRead else { return }
         await pullAll()
         discardEmptyUnfinished()        // again: the pull may have brought strays down
         guard sync.isConfigured else { return }
@@ -760,11 +758,6 @@ final class Store: ObservableObject {
 
     /// Bring down anything in the repo this device doesn't have.
     func pullAll() async {
-        // A public repo reads without a token — don't make the history wait on one.
-        guard sync.canRead else {
-            syncState = .failed("Add your repo in Settings first (owner/name).")
-            return
-        }
         syncState = .syncing
         do {
             let names = try await sync.list(path: "workouts")

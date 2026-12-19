@@ -6,23 +6,18 @@ import Security
 final class GitHubSync {
 
     private let tokenKey = "sidebyside.github.token"
-    private let repoKey  = "sidebyside.github.repo"   // "owner/name"
     private let branch   = "main"
 
-    var repo: String {
-        get { UserDefaults.standard.string(forKey: repoKey) ?? "" }
-        set { UserDefaults.standard.set(newValue, forKey: repoKey) }
-    }
+    /// Fixed: the app and its data live in this one repo, so there is nothing to pick.
+    let repo = "KatyaFedorova/benny-workout-monster"
 
     var token: String {
         get { Keychain.read(tokenKey) ?? "" }
         set { newValue.isEmpty ? Keychain.delete(tokenKey) : Keychain.write(tokenKey, newValue) }
     }
 
-    /// Reading a public repo needs no token at all, so the repo name alone is enough
-    /// to pull history down. Writing always needs one.
-    var canRead: Bool { repo.contains("/") }
-    var isConfigured: Bool { !token.isEmpty && repo.contains("/") }
+    /// Reading a public repo needs no token at all. Writing always needs one.
+    var isConfigured: Bool { !token.isEmpty }
 
     enum SyncError: LocalizedError {
         case notConfigured
@@ -30,7 +25,7 @@ final class GitHubSync {
         case badResponse
         var errorDescription: String? {
             switch self {
-            case .notConfigured: return "Add your repo and token in Settings first."
+            case .notConfigured: return "Add your GitHub token in Settings first."
             case .http(let c, let m):
                 if c == 401 { return "GitHub rejected the token (401). Check it hasn't expired." }
                 if c == 404 { return "Repo not found (404). Check the owner/name and that the token can reach it." }
@@ -42,7 +37,7 @@ final class GitHubSync {
 
     private func request(_ path: String, method: String = "GET", body: Data? = nil,
                          writing: Bool = false) throws -> URLRequest {
-        guard writing ? isConfigured : canRead else { throw SyncError.notConfigured }
+        guard !writing || isConfigured else { throw SyncError.notConfigured }
         // An empty path must NOT leave a trailing slash — "repos/owner/name/" is
         // rejected by GitHub, which made the connection test fail while every real
         // call (which always has a path) worked fine.
