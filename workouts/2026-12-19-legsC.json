@@ -250,7 +250,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "6",
+              "kg" : "7",
               "reps" : ""
             }
           }
@@ -261,7 +261,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "6",
+              "kg" : "7",
               "reps" : ""
             }
           }
@@ -273,7 +273,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-19-legsC",
-  "lastEditedAt" : "2026-12-19T06:13:32Z",
+  "lastEditedAt" : "2026-12-19T06:14:43Z",
   "notes" : [
     {
       "at" : "2026-12-19T05:08:56Z",
@@ -284,6 +284,11 @@
       "at" : "2026-12-19T06:08:10Z",
       "id" : "5FDA208B-4507-4899-BDBE-E007CBD408DB",
       "text" : "4 exercises is my sweet spt per sesh, each day leg should be not more that 4 exercises"
+    },
+    {
+      "at" : "2026-12-19T06:14:43Z",
+      "id" : "0BAD35BB-996B-4815-A0C9-83A86FEDB883",
+      "text" : "With 4 exercises I am able to grow weights"
     }
   ],
   "startedAt" : "2026-12-19T05:08:28Z"
