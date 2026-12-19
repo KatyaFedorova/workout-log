@@ -1,6 +1,10 @@
-# workout-log
+# Benny Workout Monster
 
-Training data for the Side by Side app. One JSON file per session under `workouts/`.
+A native iOS strength-training logger and the training data it writes, in one repo.
+
+- `app/` — the SwiftUI app. Build and install steps: [`app/SETUP.md`](app/SETUP.md).
+- `workouts/`, `activities/`, `program.json`, `config.json` — data the app pushes here
+  after every session. One JSON file per session under `workouts/`.
 
 Each file:
 

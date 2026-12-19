@@ -1,0 +1,30 @@
+# For XcodeGen (brew install xcodegen; xcodegen generate).
+# If you'd rather not install it, see SETUP.md for the manual Xcode route.
+name: SideBySide
+options:
+  bundleIdPrefix: com.katfedorova
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""           # Xcode fills this from your Apple ID
+    CODE_SIGN_STYLE: Automatic
+targets:
+  SideBySide:
+    type: application
+    platform: iOS
+    sources:
+      - path: SideBySide
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.katfedorova.sidebyside
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Benny Workout Monster
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: Accent
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
