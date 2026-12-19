@@ -89,9 +89,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
-              "kg" : "3",
-              "reps" : ""
+              "done" : true,
+              "kg" : "0",
+              "reps" : "10"
             }
           }
         },
@@ -101,7 +101,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "3",
+              "kg" : "0",
               "reps" : ""
             }
           }
@@ -112,7 +112,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "3",
+              "kg" : "0",
               "reps" : ""
             }
           }
@@ -262,7 +262,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-19-legsC",
-  "lastEditedAt" : "2026-12-19T05:16:57Z",
+  "lastEditedAt" : "2026-12-19T05:20:56Z",
   "notes" : [
     {
       "at" : "2026-12-19T05:08:56Z",
