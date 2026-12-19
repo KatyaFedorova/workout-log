@@ -46,6 +46,17 @@
               "reps" : ""
             }
           }
+        },
+        {
+          "id" : "ACA2EE76-CB29-42ED-8BC2-DBB1E2EDF216",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
         }
       ],
       "split" : false,
@@ -262,7 +273,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-19-legsC",
-  "lastEditedAt" : "2026-12-19T06:08:10Z",
+  "lastEditedAt" : "2026-12-19T06:11:30Z",
   "notes" : [
     {
       "at" : "2026-12-19T05:08:56Z",
