@@ -1,6 +1,6 @@
 # workout-log
 
-Private training data for [Arnold's Advice](https://github.com/KatyaFedorova/arnolds-advice).
+Training data for [Arnold's Advice](https://github.com/KatyaFedorova/arnolds-advice).
 The app pushes here after every session. One JSON file per session under `workouts/`.
 
 Each file:
