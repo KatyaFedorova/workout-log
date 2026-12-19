@@ -262,9 +262,13 @@
   ],
   "finished" : false,
   "id" : "2026-12-19-legsC",
-  "lastEditedAt" : "2026-12-19T05:08:28Z",
+  "lastEditedAt" : "2026-12-19T05:08:56Z",
   "notes" : [
-
+    {
+      "at" : "2026-12-19T05:08:56Z",
+      "id" : "3FB60DBB-BC9E-4A39-8A97-7A298E48926B",
+      "text" : "We won’t do any more calf’s - doesn’t make any sense"
+    }
   ],
   "startedAt" : "2026-12-19T05:08:28Z"
 }
