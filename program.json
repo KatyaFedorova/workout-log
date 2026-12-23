@@ -109,7 +109,7 @@
           "sets" : 3
         },
         {
-          "cue" : "Back toe down for balance only, ~90% of the load through the front leg.",
+          "cue" : "Back toe down for balance only, ~90% of the load through the front leg., book-booty signal, pause at the bottom ",
           "name" : "Kickstand RDL",
           "repHigh" : 12,
           "repLow" : 10,
@@ -278,6 +278,6 @@
     }
   ],
   "note" : "Source of truth for the program. The app reads this on launch.",
-  "updated" : "2026-12-19",
+  "updated" : "2026-12-23",
   "version" : 3
 }
