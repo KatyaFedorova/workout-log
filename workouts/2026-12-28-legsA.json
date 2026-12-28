@@ -1,0 +1,338 @@
+{
+  "dayId" : "legsA",
+  "dayName" : "Legs A",
+  "daySub" : "Unilateral hip extension · glutes",
+  "exercises" : [
+    {
+      "cue" : "Warm-up. Bodyweight.",
+      "id" : "02045128-E918-4B26-AE33-E55ED9F60144",
+      "name" : "Warm up 1",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "7CE72C40-1769-4119-9AEC-FAB72B60DB09",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Warm-up. Bodyweight. | Coach: Band kickback: left leg first, slow, hand on your left glute.",
+      "id" : "171F05C1-7BEF-4286-B30E-0B6687A36CBB",
+      "name" : "Warm up push leg back",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 10,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "F7B59138-1183-4AC4-9A36-7CE0A9C5F5B2",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Really low, like really, each time go lover",
+      "id" : "AA1476C6-137C-4CDC-ADC2-BD59B25CE2CB",
+      "name" : "Warm up sit",
+      "note" : "",
+      "repHigh" : 8,
+      "repLow" : 8,
+      "restSeconds" : 30,
+      "sets" : [
+        {
+          "id" : "96E9BD2F-DC7E-4995-A19C-043B439AB064",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Shin vertical at the top, pelvis tucked. lock pelvic on top. Do 6 kg next time, reach failure, keep pushing, 2 sec pause on the t",
+      "id" : "7EB4133B-9771-4CE6-A7E9-34D74AC0C9C9",
+      "name" : "B-Stance Hip Thrust",
+      "note" : "",
+      "repHigh" : 12,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "99BA63CE-07F2-4DCB-966C-7D35966C8159",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "3D7F1EBE-12D1-42F5-9074-260D61BFC818",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "D0662951-031B-408B-9FAB-5D8C56EBD3DA",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "A3EBDE72-04D3-421C-8C54-2691DE749114",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Torso leaned 30-45 degrees forward. Left first. Pause at the bottomm to engage glute",
+      "id" : "F77CABA5-CF3E-4BCE-B457-5CE70F9C0F4D",
+      "name" : "Bulgarian Split Squat",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "43A53457-1EF5-4DEF-BBE3-E1BC6EC3B6BC",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "4",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "CF4311F3-B12F-45A5-A79D-E63454ACF404",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "4",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "0862AA7B-8C24-495E-9871-215C400AD4D4",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "4",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "D3A09B62-00F3-4D79-B939-0F34592820E6",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "4",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Feel badly left glute and range is barely bellow the knee. Go for a good range and slowly with pause at the bottom",
+      "id" : "E4414997-0472-4D8F-89A4-10A261BD2CDC",
+      "name" : "Romanian Deadlift",
+      "note" : "",
+      "repHigh" : 10,
+      "repLow" : 8,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "1BE01540-58E6-4C08-A8BC-A7145776A805",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "88C40F83-5A60-45FD-B859-6A79EED61463",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "1A8C70FA-5700-4496-BACB-250704C7DE35",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Torso leaned forward. Stop at 15, then add load.",
+      "id" : "77EDEE8A-B7FD-4F9D-9C32-D49C142D22FA",
+      "name" : "Seated Hip Abduction",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 120,
+      "sets" : [
+        {
+          "id" : "2DFD1753-41CE-46FA-8E3A-E6A5117FEDE1",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "6",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "06ABBEF7-3702-4C9D-B7EF-222A5C98A864",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "7",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "D1A66766-BC38-4EC3-AECB-FDD951B2E922",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "7",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    },
+    {
+      "cue" : "Torso near parallel to the floor. | Coach: Set 3: one extra set, LEFT leg only.",
+      "id" : "65736788-982B-4A77-A556-683DB66F9B74",
+      "name" : "Standing Cable Kickback",
+      "note" : "",
+      "repHigh" : 15,
+      "repLow" : 12,
+      "restSeconds" : 90,
+      "sets" : [
+        {
+          "id" : "9B9818B3-390C-4BE3-B9A2-04AA87EC449E",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "10",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "EF2AB21C-AC67-47C1-AB28-C104A8B58143",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "15",
+              "reps" : ""
+            }
+          }
+        },
+        {
+          "id" : "FC5E7AB7-9A06-4E03-A2AE-07CD1AB7108C",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "15",
+              "reps" : ""
+            }
+          }
+        }
+      ],
+      "split" : false,
+      "unilateral" : false
+    }
+  ],
+  "finished" : false,
+  "id" : "2026-12-28-legsA",
+  "lastEditedAt" : "2026-12-28T08:30:44Z",
+  "notes" : [
+
+  ],
+  "startedAt" : "2026-12-28T08:30:44Z"
+}
