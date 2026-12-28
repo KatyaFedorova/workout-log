@@ -190,7 +190,7 @@
       "unilateral" : false
     },
     {
-      "cue" : "Feel badly left glute and range is barelyGo for a good range and slowly with pause at",
+      "cue" : "Go lower will feel glute better, also engage full glute due the whole range",
       "id" : "E4414997-0472-4D8F-89A4-10A261BD2CDC",
       "name" : "Romanian Deadlift",
       "note" : "",
@@ -225,9 +225,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "10",
-              "reps" : ""
+              "reps" : "7"
             }
           }
         }
@@ -330,7 +330,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-28-legsA",
-  "lastEditedAt" : "2026-12-28T09:30:56Z",
+  "lastEditedAt" : "2026-12-28T09:32:48Z",
   "notes" : [
 
   ],
