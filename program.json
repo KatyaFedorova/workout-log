@@ -36,7 +36,7 @@
           "sets" : 4
         },
         {
-          "cue" : "Torso leaned 30-45 degrees forward. Left first. Pause at the bottomm to engage glute",
+          "cue" : "Torso leaned 30-45 degrees forward. Left first. Pause at the bottomm to engage glute. Foot is on its inner surface to feel glutes more",
           "name" : "Bulgarian Split Squat",
           "repHigh" : 10,
           "repLow" : 8,
@@ -278,6 +278,6 @@
     }
   ],
   "note" : "Source of truth for the program. The app reads this on launch.",
-  "updated" : "2026-12-23",
+  "updated" : "2026-12-28",
   "version" : 3
 }
