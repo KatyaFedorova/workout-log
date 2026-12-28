@@ -295,9 +295,9 @@
           "note" : "",
           "values" : {
             "B" : {
-              "done" : false,
+              "done" : true,
               "kg" : "10",
-              "reps" : ""
+              "reps" : "15"
             }
           }
         },
@@ -307,7 +307,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "15",
+              "kg" : "10",
               "reps" : ""
             }
           }
@@ -318,7 +318,7 @@
           "values" : {
             "B" : {
               "done" : false,
-              "kg" : "15",
+              "kg" : "10",
               "reps" : ""
             }
           }
@@ -330,7 +330,7 @@
   ],
   "finished" : false,
   "id" : "2026-12-28-legsA",
-  "lastEditedAt" : "2026-12-28T09:32:48Z",
+  "lastEditedAt" : "2026-12-28T09:40:22Z",
   "notes" : [
 
   ],
