@@ -2,6 +2,7 @@
   "dayId" : "legsB",
   "dayName" : "Legs B",
   "daySub" : "Quads · calves · left glute",
+  "endedAt" : "2026-12-30T09:48:16Z",
   "exercises" : [
     {
       "cue" : "Warm-up. Bodyweight.",
@@ -114,6 +115,17 @@
               "done" : true,
               "kg" : "0",
               "reps" : "8"
+            }
+          }
+        },
+        {
+          "id" : "CE3497EA-4B13-447D-81DF-596C47C492A8",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : false,
+              "kg" : "0",
+              "reps" : "10"
             }
           }
         }
@@ -265,6 +277,17 @@
               "reps" : "15"
             }
           }
+        },
+        {
+          "id" : "8993CBDD-4115-4B39-9B9D-7012E436A0EF",
+          "note" : "",
+          "values" : {
+            "B" : {
+              "done" : true,
+              "kg" : "30",
+              "reps" : "12"
+            }
+          }
         }
       ],
       "split" : false,
@@ -317,9 +340,9 @@
       "unilateral" : false
     }
   ],
-  "finished" : false,
+  "finished" : true,
   "id" : "2026-12-30-legsB",
-  "lastEditedAt" : "2026-12-30T09:43:50Z",
+  "lastEditedAt" : "2026-12-30T09:44:33Z",
   "notes" : [
 
   ],
