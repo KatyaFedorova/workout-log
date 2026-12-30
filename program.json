@@ -130,7 +130,7 @@
           "repHigh" : 15,
           "repLow" : 12,
           "restSeconds" : 120,
-          "sets" : 3
+          "sets" : 4
         },
         {
           "cue" : "Forefoot on the plate edge, knees soft, full heel sink, 2s pause. 45 kg. | Coach: For now: 35 kg until you finish all 3 sets, then go up.",
@@ -278,6 +278,6 @@
     }
   ],
   "note" : "Source of truth for the program. The app reads this on launch.",
-  "updated" : "2026-12-28",
+  "updated" : "2026-12-30",
   "version" : 3
 }
